@@ -39,3 +39,8 @@ build/
 
 ### Mac OS ###
 .DS_Store
+# JVM crash logs / local maven backup
+hs_err_pid*.log
+replay_pid*.log
+pom.xml.versionsBackup
+test-output/
